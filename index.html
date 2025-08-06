@@ -1,0 +1,73 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <form action="">
+        <label class="labels" for="sociedad">Tipo sociedad</label>
+        <select name="sociedad" id="cars" required>
+          <option value="">Selecione una opcion...</option>
+          <option type="text" value="">Persona Natural</option>
+          <option type="text" value="">Persona Juridica</option>
+        </select>
+
+        <label for="documentoType">Tipo Documento</label>
+        <select name="documentoType" id="documentoType" required>
+          <option value="">Selecione una opcion...</option>
+          <option type="number" value="">Cedula Ciudadania</option>
+          <option type="number" value="">Pasaporte</option>
+          <option type="number" value="">NIT</option>
+          <option type="number" value="">Cedula Extranjeria</option>
+        </select>
+
+        <label for="" >Numero de identificacion</label>
+        <input type="number" required/>
+
+        <label for="">Nombre o razon social</label>
+        <label style="padding-left: 80px" for="">Apellido</label>
+        <div class="razonsocial">
+          <input type="text" required />
+
+          <input type="text" />
+        </div>
+
+        <label for="">Email</label>
+        <input type="email" required />
+
+        <label for="">Password</label>
+        <input type="password" required />
+
+        <label for="">Sector</label>
+        <br />
+        <div class="sectores">
+          <label for="">Servicios</label>
+          <input type="checkbox" required/>
+
+          <label for="">Comercio</label>
+          <input type="checkbox" />
+
+          <label for="">Industria</label>
+          <input type="checkbox" />
+        </div>
+
+        <label for="">Tipo Empresa</label>
+        <select name="empresa" id="empresa" required>
+          <option value="">Selecione una opcion...</option>
+          <option type="text" value="">Micro</option>
+          <option type="number" value="">Pequena</option>
+          <option type="number" value="">Mediana</option>
+          <option type="number" value="">Grande</option>
+          <option type="number" value="">otros</option>
+        </select>
+        <div class="buttons">
+          <input type="reset" value="Limpiar" />
+          <button>Registrar</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
